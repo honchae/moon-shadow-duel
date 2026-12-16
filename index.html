@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="build" content="22">
+<meta name="build" content="23">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<script>(function(){var B="22";try{if(sessionStorage.getItem("msd-reload")==="1"){sessionStorage.removeItem("msd-reload");return}fetch(location.pathname+location.search,{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=/name="build" content="(\d+)"/.exec(t);if(m&&m[1]!==B){sessionStorage.setItem("msd-reload","1");location.reload()}}).catch(function(){})}catch(e){}})();</script>
+<script>(function(){var B="23";try{if(sessionStorage.getItem("msd-reload")==="1"){sessionStorage.removeItem("msd-reload");return}fetch(location.pathname+location.search,{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=/name="build" content="(\d+)"/.exec(t);if(m&&m[1]!==B){sessionStorage.setItem("msd-reload","1");location.reload()}}).catch(function(){})}catch(e){}})();</script>
 <title>달그림자 결투</title>
 <meta name="claude:search" content="컴퓨터 또는 온라인 친구와 1:1로 겨루는 턴제 숨바꼭질 대전 게임. 방 25개짜리 밤의 집에서 숨어 다니며 상대를 찾아 공격하고 아이템을 쓴다. A turn-based hidden-position duel against the computer.">
 <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Dodum&display=swap" rel="stylesheet">
@@ -444,6 +444,12 @@ main{grid-template:"msg" auto "head" auto "board" auto "ctrl" auto/minmax(0,1fr)
  .bubble.taunt{font-size:clamp(20px,2.6vw,32px);left:6px;right:6px;top:1px;bottom:1px}
 }
 
+
+/* v23: 옆 빈 공간이 좁으면 기록·게임 방법을 숨기고, 펼친 게임 방법은 자기 칸 안에서 스크롤 */
+@media (min-width:761px) and (min-height:501px){
+ section>details:not(#logbox)[open]{overflow:auto;overscroll-behavior:contain}
+ section>details:not(#logbox) summary{cursor:pointer}
+}
 </style></head><meta property="og:image" content="https://moon-shadow-duel.apps.grok.bot/__cursor/preview.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -979,24 +985,37 @@ if(matchMedia("(max-width:600px) and (orientation:portrait), (max-width:520px), 
 </script>
 
 <script>
-/* v22b: 데스크톱 기록을 판 왼쪽 빈 공간에 배치 */
+/* v23: 데스크톱 기록·게임 방법은 판 옆 빈 공간에 완전히 들어갈 때만 표시 */
 (function(){
  function side(){
   const m=document.querySelector("main"),bd=document.getElementById("board");
   if(!m||!bd)return;
   const desk=matchMedia("(min-width:761px) and (min-height:501px)").matches;
-  if(!desk){["--logtop","--logw","--logmax"].forEach(k=>m.style.removeProperty(k));return}
-  const mr=m.getBoundingClientRect(),br=bd.getBoundingClientRect(),wr=document.getElementById("wrap").getBoundingClientRect();
-  const left=Math.min(br.left-mr.left,(mr.right-br.right));
+  if(!desk){["--logtop","--logw","--logmax"].forEach(k=>m.style.removeProperty(k));m.classList.remove("narrow-gutter");return}
+  const mr=m.getBoundingClientRect(),br=bd.getBoundingClientRect();
+  const hp=document.getElementById("hp");
+  let L=br.left,Rr=br.right;
+  if(hp)[...hp.querySelectorAll(".pl")].forEach(el=>{const r=el.getBoundingClientRect();if(r.width){L=Math.min(L,r.left);Rr=Math.max(Rr,r.right)}});
+  const lg=L-mr.left, rg=mr.right-Rr;
+  const g=Math.min(lg,rg);
+  const w=Math.min(300,Math.floor(g-20));
   m.style.setProperty("--logtop",Math.round(br.top-mr.top)+"px");
-  m.style.setProperty("--logw",Math.max(0,Math.min(300,Math.round(left-18)))+"px");
-  m.style.setProperty("--logmax",Math.round(br.bottom-br.top)+"px");
-  m.classList.toggle("narrow-gutter",left<150);
+  m.style.setProperty("--logw",Math.max(0,w)+"px");
+  m.style.setProperty("--logmax",Math.max(60,Math.round(br.bottom-br.top))+"px");
+  m.classList.toggle("narrow-gutter",w<140);
  }
+ window.__msdSide=side;
  addEventListener("resize",side);addEventListener("load",side);
  const bd=document.getElementById("board");
  if(bd&&window.ResizeObserver)new ResizeObserver(side).observe(bd);
- setTimeout(side,350);setTimeout(side,1200);
+ const hp=document.getElementById("hp");
+ if(hp&&window.ResizeObserver){const ro=new ResizeObserver(side);ro.observe(hp);new MutationObserver(()=>{ro.disconnect();ro.observe(hp);hp.querySelectorAll(".pl").forEach(el=>ro.observe(el));side()}).observe(hp,{childList:true,subtree:true})}
+ const mn=document.querySelector("main");
+ if(mn&&window.ResizeObserver)new ResizeObserver(side).observe(mn);
+ document.addEventListener("toggle",side,true);
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(side);
+ setTimeout(side,100);setTimeout(side,350);setTimeout(side,1200);
+ side();
 })();
-<\/script>
+</script>
 </body></html>
