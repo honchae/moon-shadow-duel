@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="build" content="24">
+<meta name="build" content="25">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <script>(function(){var B="24";try{if(sessionStorage.getItem("msd-reload")==="1"){sessionStorage.removeItem("msd-reload");return}fetch(location.pathname+location.search,{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=/name="build" content="(\d+)"/.exec(t);if(m&&m[1]!==B){sessionStorage.setItem("msd-reload","1");location.reload()}}).catch(function(){})}catch(e){}})();</script>
 <title>달그림자 결투</title>
@@ -577,7 +577,7 @@ function takeCpu(c){if(cpuDrops[c]==null||!ai)return null;if(handCount(ai)>=5)re
 function spawnLayer(layer,pos,mineSide){for(const c of Object.keys(layer))delete layer[c];const open=all.filter(c=>IN(c)&&!broken.has(c));const room=Math.min(2,open.length);const pool=open.slice();for(let i=0;i<room;i++){const c=pool.splice(Math.random()*pool.length|0,1)[0];const k=rand(BAG);if(pos!=null&&c===pos){const u=mineSide?me:ai;if(handCount(u)>=5){if(mineSide)say("handSkip")}else{u.inv[k]++;if(mineSide){say({k:"gotMine",v:{item:iname(k)}});toastGot(k);if(net)send({t:"gotItem"});pickupFx(c,k)}else say("cpuGot")}}else layer[c]=k}}
 let msgPrev=null;
 function say(...p){msgPrev=msgCur;msgCur=parts(...p);const t=rend(msgCur);const now=document.createElement("b"),old=document.createElement("small");now.textContent=t;old.textContent=msgPrev===null?"":rend(msgPrev);$("msg").replaceChildren(now,old);$("msg").animate([{background:"#7a6420"},{background:"#11143a"}],700);const l=document.createElement("li");l.textContent=t;$("log").prepend(l)}
-const EMOTES={look:{e:"😏",ko:"어디 보자~",en:"Let's see~"},hide:{e:"🤫",ko:"못 찾겠지?",en:"You won't find me"},miss:{e:"😂",ko:"빗나갔네~",en:"Missed~"},ready:{e:"😤",ko:"각오해라!",en:"Get ready!"},ouch:{e:"😵",ko:"아야!",en:"Ow!"},nice:{e:"👏",ko:"잘했어",en:"Nice one"}};
+const EMOTES={miss:{e:"😂",ko:"푸하하하하",en:"Bwahahaha!"},look:{e:"😏",ko:"애송이!",en:"Rookie!"},hide:{e:"🤫",ko:"어디 있게~",en:"Guess where I am~"},ready:{e:"😤",ko:"넌 디졌다",en:"You're dead!"},ouch:{e:"😵",ko:"아야아야!",en:"Ow ow ow!"},nice:{e:"😮",ko:"오호",en:"Oho~"}};
 let tauntCool=0,tauntMute=false,taunts={},tauntTimers={};
 function emoteText(id){const x=EMOTES[id];return x?x.e+" "+(lang==="en"?x.en:x.ko):""}
 function parkEmote(){const em=$("emote");if(em&&em.closest("#hp"))(document.querySelector("main>section")||document.body).appendChild(em)}
