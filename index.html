@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="build" content="23">
+<meta name="build" content="24">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<script>(function(){var B="23";try{if(sessionStorage.getItem("msd-reload")==="1"){sessionStorage.removeItem("msd-reload");return}fetch(location.pathname+location.search,{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=/name="build" content="(\d+)"/.exec(t);if(m&&m[1]!==B){sessionStorage.setItem("msd-reload","1");location.reload()}}).catch(function(){})}catch(e){}})();</script>
+<script>(function(){var B="24";try{if(sessionStorage.getItem("msd-reload")==="1"){sessionStorage.removeItem("msd-reload");return}fetch(location.pathname+location.search,{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=/name="build" content="(\d+)"/.exec(t);if(m&&m[1]!==B){sessionStorage.setItem("msd-reload","1");location.reload()}}).catch(function(){})}catch(e){}})();</script>
 <title>달그림자 결투</title>
 <meta name="claude:search" content="컴퓨터 또는 온라인 친구와 1:1로 겨루는 턴제 숨바꼭질 대전 게임. 방 25개짜리 밤의 집에서 숨어 다니며 상대를 찾아 공격하고 아이템을 쓴다. A turn-based hidden-position duel against the computer.">
 <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Dodum&display=swap" rel="stylesheet">
@@ -504,7 +504,7 @@ foeHeal:"상대가 에너지를 회복했습니다.",foeMovedB:"💨 상대가 �
 blockPop:"🛡 막힘!",mvAsk:"이동할 칸을 고르세요.",atkAsk:"공격할 칸을 고르세요.",
 creating:"방을 만드는 중…",noCode:"빈 방 코드를 찾지 못했습니다. 다시 시도하세요.",connectFail:"서버에 연결하지 못했습니다. 인터넷 연결을 확인하세요. 미리보기 화면에서 열었다면 Safari나 Chrome에서 파일을 열어 주세요.",offline:"인터넷에 연결되어 있지 않습니다. 연결을 확인한 뒤 다시 시도하세요.",scriptFail:"온라인 연결에 필요한 파일을 불러오지 못했습니다. 인터넷 연결을 확인하거나, 미리보기 화면이라면 Safari나 Chrome에서 파일을 열어 주세요.",rtTimeout:"실시간 서버가 제때 응답하지 않았습니다(시간 초과). 잠시 후 다시 시도하세요. 계속되면 미리보기 화면이 아닌 Safari나 Chrome에서 열어 주세요.",codeLen:"방 코드는 4글자입니다.",connecting:"접속하는 중…",notFoundRoom:"방을 찾을 수 없습니다. 코드를 다시 확인하세요.",
 connLost:"서버와의 연결이 끊어졌습니다. 처음으로 돌아가 다시 시도하세요.",foeWait:"상대 연결 끊김 — 재연결 대기 중…",waitMore:"계속 기다리기",linkFail:"연결 실패 — 다시 연결",linking:"연결 중",linkOk:"연결됨",diagTitle:"연결 기록",diagClose:"닫기",hostFirst:"방장이 먼저 시작합니다. 상대 차례입니다.",
-foeLeft:"상대가 나갔습니다. '새 게임'을 누르면 새 상대를 기다립니다.",hostLeft:"방장의 연결이 끊어졌습니다. '새 게임'을 누르면 처음 화면으로 돌아갑니다.",
+foeLeft:"상대가 나갔습니다. '새 게임'을 누르면 새 상대를 기다립니다.",foeLeftRoom:"상대가 방을 나갔어요. 처음 화면으로 돌아가면 이 방은 이어할 수 없어요.",resumeGoneLeft:"상대가 방을 나가서 이어할 수 없어요.",resumeGoneEnd:"끝난 게임이라 이어하기가 없어요.",hostLeft:"방장의 연결이 끊어졌습니다. '새 게임'을 누르면 처음 화면으로 돌아갑니다.",
 rematchAsked:"새 게임을 요청했습니다. 상대가 수락하면 시작합니다.",joined:"입장했습니다! 방장이 곧 시작합니다…",full:"방이 가득 찼습니다.",foeWants:"상대가 새 게임을 원합니다. '새 게임'을 누르면 시작합니다.",
 scanned:"🔭 상대가 전체투시로 내 위치를 확인했습니다!",exposedB:"🔭 위치 노출!",foeBoundB:"⛓ 속박당했다",nearNow:"적이 주변에 있습니다!",
 foeDecayEnd:"(상대는 부서진 방에 남아 -10)",copied:"코드를 복사했습니다.",codeCopied:"복사됨",copyFail:"복사하지 못했습니다. 직접 알려 주세요.",
@@ -532,7 +532,7 @@ foeHeal:"The opponent restored energy.",foeMovedB:"💨 The opponent moved",foeM
 blockPop:"🛡 Blocked!",mvAsk:"Choose a cell to move to.",atkAsk:"Choose a cell to attack.",
 creating:"Creating room…",noCode:"Couldn't find a free room code. Please try again.",connectFail:"Couldn't connect to the server. Check your internet connection. If you opened this in a preview viewer, open the file in Safari or Chrome.",offline:"You appear to be offline. Check your connection and try again.",scriptFail:"Couldn't load the file needed for online play. Check your internet connection, or if this is a preview viewer, open the file in Safari or Chrome.",rtTimeout:"The realtime server didn't respond in time (timed out). Please try again shortly. If it keeps happening, open the file in Safari or Chrome rather than a preview viewer.",codeLen:"The room code is 4 characters.",connecting:"Connecting…",notFoundRoom:"Room not found. Please check the code.",
 connLost:"Lost connection to the server. Go back to the start and try again.",foeWait:"Opponent disconnected — waiting to reconnect…",waitMore:"Keep waiting",linkFail:"Connection failed — reconnect",linking:"Connecting",linkOk:"Connected",diagTitle:"Connection log",diagClose:"Close",hostFirst:"The host goes first. Opponent's turn.",
-foeLeft:"Your opponent left. Press 'New game' to wait for a new opponent.",hostLeft:"The host disconnected. Press 'New game' to return to the start screen.",
+foeLeft:"Your opponent left. Press 'New game' to wait for a new opponent.",foeLeftRoom:"Your opponent left the room. Going back to the start screen ends this room for you.",resumeGoneLeft:"Your opponent left the room, so it cannot be resumed.",resumeGoneEnd:"That game is over, so there is nothing to resume.",hostLeft:"The host disconnected. Press 'New game' to return to the start screen.",
 rematchAsked:"You asked for a new game. It starts when your opponent accepts.",joined:"Joined! The host will start soon…",full:"The room is full.",foeWants:"Your opponent wants a new game. Press 'New game' to start.",
 scanned:"🔭 The opponent used Full scan and saw your position!",exposedB:"🔭 Position exposed!",foeBoundB:"⛓ You are bound",nearNow:"The enemy is nearby!",
 foeDecayEnd:"(The opponent stayed in a broken room: -10)",copied:"Code copied.",codeCopied:"Copied",copyFail:"Couldn't copy. Please share it manually.",
@@ -772,8 +772,8 @@ function scheduleReconnect(){clearTimeout(stableTimer);if(!net||linkStop||linkBu
 async function reconnect(){if(linkBusy||!net||linkStop)return;if(net.ch&&net.ch.state==="joined"){net.up=true;setLink("green");return}if(document.visibilityState==="hidden"){linkPend=true;return}if(linkTry>=5||(linkStarted&&Date.now()-linkStarted>15000)){stopLink();return}linkBusy=true;linkTry++;setLink("yellow");dlog("re","attempt "+linkTry);try{await connectOnce(net.code,!!net.host,true,12000);linkBusy=false;setLink("green")}catch(e){linkBusy=false;dlog("re","fail "+(e&&e.kind||""));if(!linkStop)scheduleReconnect()}}
 function poke(){if(document.visibilityState==="hidden"||!net)return;if(linkPend||linkSt!=="green"){linkPend=false;if(!linkStop)scheduleReconnect()}}
 function manualReconnect(){linkStop=false;linkTry=0;linkStarted=0;linkPend=false;clearTimeout(linkTimer);linkTimer=0;reconnect()}
-function leave(){game++;clearTimeout(joinTimer);role="play";specs={};specLines={};specCage={};watchN=0;sawHost=false;sawGuest=false;crowdEls={};watchIds={};if($("eyes")){showEl($("eyes"),false);$("eyes").replaceChildren();if($("msg"))$("msg").style.paddingRight=""}showEl($("mwatch"),false);if(net){send({t:"bye"});const c=net.ch;net=null;foeId=null;setTimeout(()=>{try{sb.removeChannel(c)}catch(e){}},400)}showEl($("room"),false);$("room").textContent=""}
-function showMenu(){leave();$("menu").hidden=false;$("mlang").hidden=false;panel("mmain");menuMsg("");showRec();offerResume()}
+function leave(deliberate){game++;clearTimeout(joinTimer);role="play";specs={};specLines={};specCage={};watchN=0;sawHost=false;sawGuest=false;crowdEls={};watchIds={};if($("eyes")){showEl($("eyes"),false);$("eyes").replaceChildren();if($("msg"))$("msg").style.paddingRight=""}showEl($("mwatch"),false);if(net){send(deliberate?{t:"bye",left:true}:{t:"bye"});const c=net.ch;net=null;foeId=null;setTimeout(()=>{try{sb.removeChannel(c)}catch(e){}},400)}showEl($("room"),false);$("room").textContent=""}
+function showMenu(deliberate){leave(!!deliberate);if(deliberate)clearSess();$("menu").hidden=false;$("mlang").hidden=false;panel("mmain");menuMsg("");if(resumeNote){menuMsg(resumeNote);resumeNote=null}showRec();offerResume()}
 async function connect(code,host){let last;for(let a=0;a<3;a++){try{return await connectOnce(code,host)}catch(e){last=e;if(e.kind==="script"||(e.kind==="timeout"&&a>=1))break;if(net){const c=net.ch;net=null;try{sb&&sb.removeChannel(c)}catch(_){}}await sleep(1000*(a+1))}}throw last}
 async function dropChannel(ch){if(!sb){chanLive=0;return}if(ch){try{await sb.removeChannel(ch)}catch(e){}try{sb.realtime&&sb.realtime._remove&&sb.realtime._remove(ch)}catch(e){}}chanLive=sb.getChannels().length}
 async function connectOnce(code,host,keep,joinMs){
@@ -825,7 +825,7 @@ else{phase="end";busy=true;say("hostLeft")}
 if(me)draw()}
 function newGame(){
 if(!net){$("menu").hidden=true;return start()}
-if(!foeId){if(net.host){$("menu").hidden=false;$("mlang").hidden=false;panel("mroom");showRoomLink(net.code);menuMsg("")}else showMenu();return}
+if(!foeId){if(net.host){$("menu").hidden=false;$("mlang").hidden=false;panel("mroom");showRoomLink(net.code);menuMsg("")}else showMenu(true);return}
 if(wantNew)return;wantNew=true;
 if(net.host&&foeWants)return beginRound();
 send({t:"rematch"});say("rematchAsked")}
@@ -868,7 +868,7 @@ if(role==="watch"){if(t==="bye"){delete watchIds[m.from];refreshEyes();specDrop(
 if(t==="join"){if(!net||!net.host)return;if(foeId&&foeId!==m.from)return send({t:"full",to:m.from});foeId=m.from;send({t:"welcome",to:m.from,name:myName});return beginRound()}
 if(t==="welcome"){foeId=m.from;clearTimeout(joinTimer);menuMsg("joined");return}
 if(t==="full"){if(m.to!==myId)return;offerWatch();return}
-if(t==="bye"){delete watchIds[m.from];refreshEyes();if(m.from===foeId)foeGone();return}
+if(t==="bye"){delete watchIds[m.from];refreshEyes();if(m.from===foeId){const wasLeft=!!m.left;foeGone();if(wasLeft)foeLeftRoom()}return}
 if(!foeId||m.from!==foeId)return;
 if(t==="start"){const g=intIn(m.g,1,500);if(g===null)return;round=g;return enterGame()}
 if(m.g!==round)return;
@@ -902,9 +902,9 @@ $("link").addEventListener("pointercancel",()=>clearTimeout(linkHold));
 $("link").onclick=()=>{if(linkHeld){linkHeld=false;return}manualReconnect()};
 $("dot").addEventListener("click",e=>{e.stopPropagation();e.preventDefault();const now=Date.now();if(now-dotAt>2500)dotTaps=0;dotAt=now;dotTaps++;if(dotTaps>=5){dotTaps=0;toggleDiag(true);dlog("ui","taps")}});
 $("diagX").onclick=()=>toggleDiag(false);
-$("mback").onclick=showMenu;
+$("mback").onclick=()=>showMenu(true);
 $("mcopy").onclick=()=>copyPlain($("mcode").textContent,true);$("mlinkcopy").onclick=()=>copyJoinLink();
-$("home").onclick=()=>{if((phase==="play"||phase==="place")&&!confirm(T("confirmHome")))return;showMenu()};
+$("home").onclick=()=>{if((phase==="play"||phase==="place")&&!confirm(T("confirmHome")))return;showMenu(true)};
 addEventListener("pagehide",()=>{dlog("vis","pagehide");try{saveSess()}catch(e){}});
 document.addEventListener("visibilitychange",()=>{dlog("vis",document.visibilityState);if(document.visibilityState==="hidden"){if(linkTimer){clearTimeout(linkTimer);linkTimer=0;linkPend=true}return}poke()});
 setInterval(watchFoe,2000);
@@ -923,11 +923,16 @@ async function copyPlain(text,asCode){const ok=await copyText(text||"");menuMsg(
 async function shareCode(){if(!net)return;dlog("ui","share");const code=net.code,url=roomUrl(code);let ok=false;try{await navigator.clipboard.writeText(url);ok=true}catch(e){}const el=$("room");el.textContent=ok?T("codeCopied"):T("copyFail");clearTimeout(codeFlash);codeFlash=setTimeout(()=>{if(net)showRoom()},1200);if(navigator.share){try{await navigator.share({title:T("title"),text:url,url})}catch(e){}}}
 function roomParam(){try{return (new URLSearchParams(location.search).get("room")||"").trim().toUpperCase()}catch(e){return ""}}
 function prefillRoom(){const code=roomParam();if(code.length!==4||[...code].some(c=>!CODE_CH.includes(c)))return;$("min").value=code;panel("mjoin");joinRoom()}
-function savedSess(){try{const raw=JSON.parse(sessionStorage.getItem("dalgeurimja-sess")||"null");if(!raw||Date.now()-(raw.at||0)>180000||!raw.code||[...raw.code].some(c=>!CODE_CH.includes(c)))return null;return raw}catch(e){return null}}
-function offerResume(){const el=$("mresume");if(!el)return;const on=!!savedSess()&&!roomParam();showEl(el,on);el.textContent=T("resumeBtn")}
+var sessAbandoned=false,sessAbandonedCode=null,resumeNote=null;
+function clearSess(){try{sessionStorage.removeItem("dalgeurimja-sess")}catch(e){}try{localStorage.removeItem("dalgeurimja-sess")}catch(e){}}
+function foeLeftRoom(){sessAbandoned=true;sessAbandonedCode=net?net.code:null;try{saveSess()}catch(e){}say("foeLeftRoom")}
+function savedSess(){try{let st=sessionStorage.getItem("dalgeurimja-sess");if(!st)st=localStorage.getItem("dalgeurimja-sess");const raw=JSON.parse(st||"null");if(!raw||Date.now()-(raw.at||0)>180000||!raw.code||[...raw.code].some(c=>!CODE_CH.includes(c)))return null;return raw}catch(e){return null}}
+function offerResume(){const el=$("mresume");if(!el)return;let sv=savedSess();
+if(sv&&(sv.abandoned||sv.phase==="end")){clearSess();resumeNote=sv.abandoned?"resumeGoneLeft":"resumeGoneEnd";if($("menu")&&!$("menu").hidden&&$("mmain")&&!$("mmain").hidden){menuMsg(resumeNote);resumeNote=null}sv=null}
+const on=!!sv&&!roomParam();showEl(el,on);el.textContent=T("resumeBtn")}
 function snapPub(){return{t:"snap",phase:phase==="place"||phase==="play"||phase==="end"?phase:"play",hp:me?me.hp:100,bind:me?me.bind|0:0,sh:!!(me&&me.shield),foeHp:ai?ai.hp:100,foeBind:ai?ai.bind|0:0,turn:phase==="end"?"end":phase==="place"?"place":foeThinking?"foe":"me",br:[...broken].filter(c=>cellOf(c)!==null).slice(0,25)}}
 function applySnap(m){if(m.from!==foeId)return;const hp=intIn(m.hp,0,100),bind=intIn(m.bind,0,1),foeHp=intIn(m.foeHp,0,100),foeBind=intIn(m.foeBind,0,1);if(hp===null||bind===null||foeHp===null||foeBind===null)return;if(m.phase!=="place"&&m.phase!=="play"&&m.phase!=="end")return;if(m.turn!=="me"&&m.turn!=="foe"&&m.turn!=="place"&&m.turn!=="end")return;if(!Array.isArray(m.br)||m.br.length>25)return;const br=[];for(const c of m.br){const x=cellOf(c);if(x===null)return;br.push(x)}if(!me)me=mk();if(!ai)ai=mk();ai.hp=hp;ai.bind=bind;me.hp=foeHp;me.bind=foeBind;broken=new Set(br);phase=m.turn==="place"?"place":m.phase;foeThinking=m.turn==="me";if(role==="watch")drawWatch();else draw()}
-function saveSess(){if(!net)return;try{sessionStorage.setItem("dalgeurimja-sess",JSON.stringify({at:Date.now(),code:net.code,role,host:!!net.host,foeId,round,phase:phase||"",me:me?{pos:me.pos,hp:me.hp,bind:me.bind|0,shield:!!me.shield,inv:me.inv}:null,ai:ai?{hp:ai.hp,bind:ai.bind|0}:null,seen,mine:itemList(mine),myGo:phase==="play"&&!foeThinking}))}catch(e){}}
+function saveSess(){if(!net)return;try{if(sessAbandoned&&sessAbandonedCode!==net.code)sessAbandoned=false;const js=JSON.stringify({abandoned:!!sessAbandoned,at:Date.now(),code:net.code,role,host:!!net.host,foeId,round,phase:phase||"",me:me?{pos:me.pos,hp:me.hp,bind:me.bind|0,shield:!!me.shield,inv:me.inv}:null,ai:ai?{hp:ai.hp,bind:ai.bind|0}:null,seen,mine:itemList(mine),myGo:phase==="play"&&!foeThinking});sessionStorage.setItem("dalgeurimja-sess",js);localStorage.setItem("dalgeurimja-sess",js)}catch(e){}}
 async function resumeSess(){const raw=savedSess();if(!raw)return;const code=raw.code;if([...code].some(c=>!CODE_CH.includes(c)))return;role=raw.role==="watch"?"watch":"play";try{await connectOnce(code,!!raw.host,true)}catch(e){return}foeId=idOk(raw.foeId)?raw.foeId:null;round=intIn(raw.round,0,500)||0;if(!me)me=mk();if(!ai)ai=mk();if(raw.me){if(raw.me.pos===-1||cellOf(raw.me.pos)!==null)me.pos=raw.me.pos;if(intIn(raw.me.hp,0,100)!==null)me.hp=raw.me.hp;if(intIn(raw.me.bind,0,1)!==null)me.bind=raw.me.bind;me.shield=!!raw.me.shield;if(raw.me.inv&&typeof raw.me.inv==="object")for(const k of Object.keys(IT)){const n=intIn(raw.me.inv[k],0,5);if(n!==null)me.inv[k]=n}}if(raw.ai){if(intIn(raw.ai.hp,0,100)!==null)ai.hp=raw.ai.hp;if(intIn(raw.ai.bind,0,1)!==null)ai.bind=raw.ai.bind}if(raw.seen===-1||cellOf(raw.seen)!==null)seen=raw.seen;if(raw.mine){const parsed=readItems(raw.mine);if(parsed)mine=parsed}phase=raw.phase==="play"||raw.phase==="place"||raw.phase==="end"?raw.phase:"play";if(phase==="play"&&raw.myGo===false)foeThinking=true;picks=[];marks={me:[],ai:[]};mode=item=null;used=false;busy=false;$("menu").hidden=true;showRoom();if(role==="watch")drawWatch();else draw();send({t:"sync"})}
 function applyLang(){
 document.documentElement.lang=lang;document.title=T("title");
@@ -943,7 +948,7 @@ showRoom();if(role==="watch")drawWatch();else if(me)draw()}
 function toggleLang(){lang=lang==="ko"?"en":"ko";try{localStorage.setItem("dalgeurimja-lang",lang)}catch(e){}applyLang()}
 $("lang").onclick=toggleLang;$("mlang").onclick=toggleLang;
 applyLang();
-prefillRoom();offerResume();$("mresume").onclick=()=>resumeSess();
+prefillRoom();offerResume();$("mresume").onclick=()=>{offerResume();if($("mresume").hidden){if(resumeNote){menuMsg(resumeNote);resumeNote=null}return}resumeSess()};
 if(matchMedia("(max-width:600px) and (orientation:portrait), (max-width:520px), (max-height:500px)").matches)$("logbox").open=false;
 </script>
 <script>
